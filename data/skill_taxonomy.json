@@ -1,0 +1,1661 @@
+{
+  "version": "3.0.0",
+  "categories": [
+    {
+      "id": "tools",
+      "name_en": "Tools & Tech",
+      "name_ar": "الأدوات والتقنيات",
+      "color": "#0B6E4F"
+    },
+    {
+      "id": "methods",
+      "name_en": "Methods & Ops",
+      "name_ar": "المنهجيات والعمليات",
+      "color": "#1D4ED8"
+    },
+    {
+      "id": "certifications",
+      "name_en": "Certifications",
+      "name_ar": "الشهادات المهنية",
+      "color": "#B45309"
+    },
+    {
+      "id": "core_skills",
+      "name_en": "Core Skills",
+      "name_ar": "المهارات الأساسية",
+      "color": "#6D28D9"
+    }
+  ],
+  "skills": [
+    {
+      "id": "excel",
+      "name_en": "Microsoft Excel / VBA",
+      "name_ar": "إكسل المتقدم وVBA",
+      "category": "tools",
+      "aliases": [
+        "excel",
+        "ms excel",
+        "microsoft excel",
+        "advanced excel",
+        "excel vba",
+        "pivot tables",
+        "power query",
+        "xlookup",
+        "vlookup",
+        "اكسل",
+        "إكسل",
+        "الاكسل",
+        "مايكروسوفت اكسل",
+        "pivottables",
+        "power pivot",
+        "google sheets",
+        "spreadsheets",
+        "macros"
+      ]
+    },
+    {
+      "id": "power_bi",
+      "name_en": "Power BI",
+      "name_ar": "باور بي آي (Power BI)",
+      "category": "tools",
+      "aliases": [
+        "power bi",
+        "powerbi",
+        "ms power bi",
+        "microsoft power bi",
+        "باور بي اي",
+        "باور بي آي",
+        "power bi report server",
+        "power bi service",
+        "power bi desktop"
+      ]
+    },
+    {
+      "id": "sql",
+      "name_en": "SQL / Databases",
+      "name_ar": "قواعد البيانات SQL",
+      "category": "tools",
+      "aliases": [
+        "sql",
+        "t-sql",
+        "pl/sql",
+        "postgresql",
+        "postgres",
+        "mysql",
+        "sqlite",
+        "bigquery",
+        "sql server",
+        "قواعد البيانات",
+        "اس كيو ال",
+        "oracle database",
+        "microsoft sql server",
+        "ms sql",
+        "nosql",
+        "mariadb"
+      ]
+    },
+    {
+      "id": "python",
+      "name_en": "Python",
+      "name_ar": "لغة بايثون (Python)",
+      "category": "tools",
+      "aliases": [
+        "python",
+        "pandas",
+        "numpy",
+        "jupyter",
+        "بايثون"
+      ]
+    },
+    {
+      "id": "dax_modeling",
+      "name_en": "DAX & Data Modeling",
+      "name_ar": "DAX ونمذجة البيانات",
+      "category": "tools",
+      "aliases": [
+        "dax",
+        "data modeling",
+        "data modelling",
+        "star schema",
+        "semantic model",
+        "نمذجة البيانات",
+        "etl",
+        "elt",
+        "etl/elt",
+        "data warehouse",
+        "edw",
+        "dimensional modeling"
+      ]
+    },
+    {
+      "id": "ms_project",
+      "name_en": "MS Project",
+      "name_ar": "مايكروسوفت بروجكت",
+      "category": "tools",
+      "aliases": [
+        "ms project",
+        "microsoft project",
+        "msp",
+        "مايكروسوفت بروجكت",
+        "ام اس بروجكت",
+        "ms project server",
+        "microsoft project server"
+      ]
+    },
+    {
+      "id": "primavera",
+      "name_en": "Primavera P6",
+      "name_ar": "بريمافيرا P6",
+      "category": "tools",
+      "aliases": [
+        "primavera",
+        "primavera p6",
+        "p6",
+        "بريمافيرا"
+      ]
+    },
+    {
+      "id": "erp_sap",
+      "name_en": "ERP / SAP / Oracle",
+      "name_ar": "أنظمة ERP / SAP / Oracle",
+      "category": "tools",
+      "aliases": [
+        "erp",
+        "sap",
+        "sap ariba",
+        "sap s/4hana",
+        "oracle erp",
+        "oracle fusion",
+        "odoo",
+        "ساب",
+        "اوراكل",
+        "أنظمة تخطيط الموارد",
+        "sap pm",
+        "sap srm",
+        "sap ibp",
+        "sap activate",
+        "sap erp",
+        "oracle cloud erp",
+        "jd edwards",
+        "microsoft dynamics",
+        "maximo",
+        "netsuite"
+      ]
+    },
+    {
+      "id": "tableau_looker",
+      "name_en": "Tableau / Looker",
+      "name_ar": "تابلو / لوكر",
+      "category": "tools",
+      "aliases": [
+        "tableau",
+        "looker",
+        "looker studio",
+        "qlik",
+        "qlik sense",
+        "تابلو",
+        "qlikview",
+        "google data studio",
+        "looker cloud",
+        "microstrategy"
+      ]
+    },
+    {
+      "id": "power_automate",
+      "name_en": "Process Automation / Low-Code",
+      "name_ar": "أتمتة العمليات (Low-Code)",
+      "category": "tools",
+      "aliases": [
+        "power automate",
+        "power platform",
+        "process automation",
+        "workflow automation",
+        "rpa",
+        "uipath",
+        "zapier",
+        "make.com",
+        "n8n",
+        "low-code",
+        "no-code",
+        "اتمتة العمليات",
+        "اتمتة الاجراءات",
+        "الأتمتة",
+        "باور اوتوميت",
+        "power apps",
+        "power pages",
+        "dataverse",
+        "copilot studio",
+        "ai builder",
+        "business process automation",
+        "reporting automation",
+        "report automation",
+        "data pipeline"
+      ]
+    },
+    {
+      "id": "applied_ai",
+      "name_en": "Applied & Generative AI",
+      "name_ar": "الذكاء الاصطناعي التطبيقي والتوليدي",
+      "category": "tools",
+      "aliases": [
+        "generative ai",
+        "genai",
+        "gen ai",
+        "ai tools",
+        "ai workflows",
+        "ai literacy",
+        "ai-assisted",
+        "prompt engineering",
+        "copilot",
+        "llm",
+        "llms",
+        "artificial intelligence",
+        "ai automation",
+        "الذكاء الاصطناعي",
+        "الذكاء الاصطناعي التوليدي",
+        "ادوات الذكاء الاصطناعي",
+        "agentic ai",
+        "agentic",
+        "rag",
+        "claude code",
+        "machine learning",
+        "mlops",
+        "tensorflow",
+        "pytorch",
+        "deep learning",
+        "nlp",
+        "predictive modeling",
+        "ai strategy",
+        "ai planning",
+        "ai-based",
+        "ai-enabled",
+        "data & ai",
+        "ethical ai",
+        "responsible ai",
+        "foundation models",
+        "transformers"
+      ]
+    },
+    {
+      "id": "jira_asana",
+      "name_en": "Jira / Asana / ClickUp",
+      "name_ar": "جيرا / أسانا / إدارة المهام",
+      "category": "tools",
+      "aliases": [
+        "jira",
+        "confluence",
+        "asana",
+        "clickup",
+        "monday.com",
+        "trello",
+        "smartsheet",
+        "notion",
+        "جيرا",
+        "azure devops",
+        "atlassian",
+        "jira service desk",
+        "miro"
+      ]
+    },
+    {
+      "id": "kpi_reporting",
+      "name_en": "KPI & Dashboard Reporting",
+      "name_ar": "تقارير ومؤشرات الأداء KPIs",
+      "category": "methods",
+      "aliases": [
+        "kpi",
+        "kpis",
+        "key performance indicators",
+        "performance reporting",
+        "management reporting",
+        "dashboards",
+        "dashboarding",
+        "status reports",
+        "executive reporting",
+        "مؤشرات الاداء",
+        "تقارير الاداء",
+        "لوحات المعلومات",
+        "لوحات المتابعة",
+        "التقارير الدورية",
+        "kri",
+        "sla & kpi",
+        "okr",
+        "okrs",
+        "wbr",
+        "mbr",
+        "qbr",
+        "business intelligence",
+        "data visualization",
+        "interactive dashboards",
+        "exception-based reporting"
+      ]
+    },
+    {
+      "id": "data_governance",
+      "name_en": "Data Governance & Quality",
+      "name_ar": "حوكمة وجودة البيانات",
+      "category": "methods",
+      "aliases": [
+        "data governance",
+        "data quality",
+        "data cleaning",
+        "data cleansing",
+        "data validation",
+        "data integrity",
+        "master data",
+        "mdm",
+        "reconciliation",
+        "ndmo",
+        "pdpl",
+        "حوكمة البيانات",
+        "جودة البيانات",
+        "تنظيف البيانات",
+        "التحقق من البيانات",
+        "تنقيح البيانات",
+        "data stewardship",
+        "data lineage",
+        "metadata management",
+        "data catalog",
+        "data classification",
+        "sdaia",
+        "dama",
+        "data quality management",
+        "data architecture",
+        "data privacy",
+        "privacy impact assessments",
+        "reference data"
+      ]
+    },
+    {
+      "id": "process_sops",
+      "name_en": "Process Improvement & SOPs",
+      "name_ar": "تحسين الإجراءات وأدلة العمل SOPs",
+      "category": "methods",
+      "aliases": [
+        "sop",
+        "sops",
+        "standard operating procedures",
+        "process improvement",
+        "process optimization",
+        "process mapping",
+        "bpmn",
+        "workflow design",
+        "operational excellence",
+        "continuous improvement",
+        "تحسين الاجراءات",
+        "تطوير الاجراءات",
+        "ادلة العمل",
+        "التميز التشغيلي",
+        "هندسة الاجراءات",
+        "lean manufacturing",
+        "kaizen",
+        "gemba",
+        "tpm",
+        "6s",
+        "5s",
+        "dmaic",
+        "process standardization",
+        "8d problem solving",
+        "fmea",
+        "rcm",
+        "root cause analysis"
+      ]
+    },
+    {
+      "id": "project_controls",
+      "name_en": "Project Scheduling & Controls",
+      "name_ar": "الجدولة وضبط المشاريع",
+      "category": "methods",
+      "aliases": [
+        "project scheduling",
+        "project controls",
+        "project tracking",
+        "milestones",
+        "milestone tracking",
+        "gantt",
+        "wbs",
+        "critical path",
+        "earned value",
+        "evm",
+        "pmo governance",
+        "جدولة المشاريع",
+        "متابعة المشاريع",
+        "الجدول الزمني",
+        "ضبط المشاريع",
+        "نطاق المشروع",
+        "epmo",
+        "project charter",
+        "baseline management",
+        "baseline scheduling",
+        "stage-gate",
+        "cpm",
+        "look-ahead planning",
+        "schedule risk",
+        "estimate-at-completion",
+        "eac",
+        "resource-loaded scheduling",
+        "portfolio management",
+        "benefits realization",
+        "change control"
+      ]
+    },
+    {
+      "id": "risk_raid",
+      "name_en": "Risk & Issue Management (RAID)",
+      "name_ar": "إدارة المخاطر وسجل RAID",
+      "category": "methods",
+      "aliases": [
+        "risk management",
+        "risk register",
+        "raid",
+        "raid log",
+        "issue tracking",
+        "mitigation",
+        "risk assessment",
+        "escalations",
+        "ادارة المخاطر",
+        "سجل المخاطر",
+        "تحليل المخاطر",
+        "المعوقات",
+        "risk logs",
+        "issue log",
+        "risk & issue",
+        "enterprise risk management",
+        "erm",
+        "business continuity",
+        "bcm",
+        "bia",
+        "disaster recovery",
+        "drp",
+        "tprm",
+        "third-party risk",
+        "crisis management"
+      ]
+    },
+    {
+      "id": "budget_cost",
+      "name_en": "Budgeting & Cost Control",
+      "name_ar": "الميزانيات وضبط التكاليف",
+      "category": "methods",
+      "aliases": [
+        "budgeting",
+        "budget tracking",
+        "cost control",
+        "financial modeling",
+        "variance analysis",
+        "expenditures",
+        "forecasting",
+        "cost efficiency",
+        "roi",
+        "الميزانية",
+        "الميزانيات",
+        "ضبط التكاليف",
+        "الرقابة المالية",
+        "التكلفة",
+        "p&l",
+        "fp&a",
+        "zero-based budgeting",
+        "zbb",
+        "rolling forecasts",
+        "cash flow",
+        "working capital",
+        "profitability analysis",
+        "margin analysis",
+        "revenue recognition",
+        "scenario analysis",
+        "break-even",
+        "dcf",
+        "cost optimization"
+      ]
+    },
+    {
+      "id": "brd_requirements",
+      "name_en": "Business Requirements (BRD)",
+      "name_ar": "تحليل وجمع المتطلبات BRD",
+      "category": "methods",
+      "aliases": [
+        "brd",
+        "business requirements",
+        "requirements gathering",
+        "user stories",
+        "functional specifications",
+        "gap analysis",
+        "uat",
+        "feasibility study",
+        "جمع المتطلبات",
+        "تحليل المتطلبات",
+        "دراسة الجدوى",
+        "تحليل الفجوات",
+        "frd",
+        "requirement gathering",
+        "requirements translation",
+        "scope sheet",
+        "user acceptance"
+      ]
+    },
+    {
+      "id": "change_adkar",
+      "name_en": "Change Management (ADKAR)",
+      "name_ar": "إدارة التغيير (ADKAR)",
+      "category": "methods",
+      "aliases": [
+        "change management",
+        "adkar",
+        "prosci",
+        "adoption tracking",
+        "organizational change",
+        "readiness assessment",
+        "ادارة التغيير",
+        "ادكار"
+      ]
+    },
+    {
+      "id": "vendor_procurement",
+      "name_en": "Vendor & Procurement Ops",
+      "name_ar": "إدارة الموردين وعمليات العقود",
+      "category": "methods",
+      "aliases": [
+        "vendor management",
+        "supplier management",
+        "procurement",
+        "rfp",
+        "tendering",
+        "contract administration",
+        "sla",
+        "slas",
+        "service level agreements",
+        "ادارة الموردين",
+        "المشتريات",
+        "العقود",
+        "اتفاقيات مستوى الخدمة",
+        "المناقصات",
+        "rfq",
+        "rfi",
+        "procure-to-pay",
+        "p2p",
+        "strategic sourcing",
+        "bid evaluation",
+        "category management",
+        "contractor coordination",
+        "sub-contracting",
+        "framework agreements",
+        "due diligence",
+        "purchase order"
+      ]
+    },
+    {
+      "id": "exec_decks",
+      "name_en": "Executive Presentations",
+      "name_ar": "العروض التنفيذية وسرد البيانات",
+      "category": "methods",
+      "aliases": [
+        "powerpoint",
+        "executive presentations",
+        "board decks",
+        "storytelling",
+        "data storytelling",
+        "slide decks",
+        "steering committee",
+        "العروض التقديمية",
+        "عروض تنفيذية",
+        "باوربوينت",
+        "ms powerpoint",
+        "microsoft powerpoint",
+        "board reporting",
+        "management presentations",
+        "client presentations"
+      ]
+    },
+    {
+      "id": "pmp_capm",
+      "name_en": "PMP / CAPM",
+      "name_ar": "شهادة PMP / CAPM",
+      "category": "certifications",
+      "aliases": [
+        "pmp",
+        "capm",
+        "pmi",
+        "pmi-sp",
+        "pmbok"
+      ]
+    },
+    {
+      "id": "pl300",
+      "name_en": "Power BI (PL-300)",
+      "name_ar": "شهادة PL-300",
+      "category": "certifications",
+      "aliases": [
+        "pl-300",
+        "pl300",
+        "microsoft certified data analyst",
+        "power bi data analyst associate"
+      ]
+    },
+    {
+      "id": "lean_six_sigma",
+      "name_en": "Lean Six Sigma",
+      "name_ar": "لين ستة سيجما (Lean Six Sigma)",
+      "category": "certifications",
+      "aliases": [
+        "six sigma",
+        "lean six sigma",
+        "green belt",
+        "yellow belt",
+        "black belt",
+        "ستة سيجما",
+        "lean/six sigma"
+      ]
+    },
+    {
+      "id": "prince2_agile",
+      "name_en": "PRINCE2 / Agile / Scrum",
+      "name_ar": "PRINCE2 / أجايل / سكرم",
+      "category": "certifications",
+      "aliases": [
+        "prince2",
+        "pmi-acp",
+        "pmi-rmp",
+        "scrum master",
+        "csm",
+        "agile",
+        "الاجايل",
+        "أجايل",
+        "scrum",
+        "kanban",
+        "safe",
+        "safe agilist",
+        "agile methodologies",
+        "sprint planning",
+        "backlog management"
+      ]
+    },
+    {
+      "id": "stakeholder_mgmt",
+      "name_en": "Stakeholder Management",
+      "name_ar": "إدارة أصحاب المصلحة",
+      "category": "core_skills",
+      "aliases": [
+        "stakeholder management",
+        "stakeholders",
+        "stakeholder engagement",
+        "executive communication",
+        "client management",
+        "اصحاب المصلحة",
+        "الجهات المعنية",
+        "التواصل مع الادارة العليا",
+        "stakeholder collaboration",
+        "stakeholder communication",
+        "stakeholder alignment",
+        "stakeholder coordination",
+        "stakeholder influence",
+        "stakeholder partnership",
+        "vendor and stakeholder",
+        "executive stakeholder",
+        "regulator liaison"
+      ]
+    },
+    {
+      "id": "analytical_thinking",
+      "name_en": "Analytical Thinking",
+      "name_ar": "التفكير التحليلي",
+      "category": "core_skills",
+      "aliases": [
+        "analytical thinking",
+        "analytical skills",
+        "data-driven",
+        "root-cause",
+        "root cause",
+        "quantitative analysis",
+        "insights",
+        "التفكير التحليلي",
+        "مهارات تحليلية",
+        "تحليل البيانات",
+        "اتخاذ القرار المبني على البيانات",
+        "analytical capabilities",
+        "statistical analysis",
+        "a/b testing",
+        "hypothesis testing",
+        "experimentation",
+        "diagnostic",
+        "benchmarking",
+        "business analysis"
+      ]
+    },
+    {
+      "id": "cross_functional",
+      "name_en": "Cross-Functional Coordination",
+      "name_ar": "التنسيق بين الإدارات والفرق",
+      "category": "core_skills",
+      "aliases": [
+        "cross-functional",
+        "cross functional",
+        "coordination",
+        "liaise",
+        "collaborate across",
+        "multi-department",
+        "regional teams",
+        "التنسيق بين الادارات",
+        "التنسيق مع الفرق",
+        "تنسيق العمل",
+        "متعدد التخصصات"
+      ]
+    },
+    {
+      "id": "bilingual_ar_en",
+      "name_en": "Arabic & English Fluency",
+      "name_ar": "إجادة العربية والإنجليزية",
+      "category": "core_skills",
+      "aliases": [
+        "bilingual",
+        "arabic and english",
+        "english and arabic",
+        "fluent in english",
+        "arabic speaker",
+        "اللغة الانجليزية",
+        "العربية والانجليزية",
+        "ثنائي اللغة",
+        "arabic & english",
+        "arabic/english",
+        "english/arabic",
+        "arabic (fluent)",
+        "english (fluent",
+        "english fluency",
+        "advanced english",
+        "native/fluent"
+      ]
+    },
+    {
+      "id": "problem_solving",
+      "name_en": "Problem Solving",
+      "name_ar": "حل المشكلات",
+      "category": "core_skills",
+      "aliases": [
+        "problem solving",
+        "problem-solving",
+        "resolve issues",
+        "troubleshooting",
+        "bottlenecks",
+        "حل المشكلات",
+        "معالجة التحديات",
+        "تذليل العقبات"
+      ]
+    },
+    {
+      "id": "documentation",
+      "name_en": "Documentation & Compliance",
+      "name_ar": "التوثيق والالتزام بالحوكمة",
+      "category": "core_skills",
+      "aliases": [
+        "documentation",
+        "document control",
+        "audit trail",
+        "audit requirements",
+        "policy compliance",
+        "record keeping",
+        "traceability",
+        "التوثيق",
+        "ضبط الوثائق",
+        "الالتزام بالسياسات",
+        "الارشفة",
+        "حفظ السجلات",
+        "minutes of meeting",
+        "mom",
+        "submittals tracking",
+        "dms",
+        "document management system",
+        "archiving",
+        "as-built"
+      ]
+    },
+    {
+      "id": "communication",
+      "name_en": "Communication & Facilitation",
+      "name_ar": "التواصل وإدارة الاجتماعات",
+      "category": "core_skills",
+      "aliases": [
+        "communication skills",
+        "meeting minutes",
+        "facilitation",
+        "workshops",
+        "action items",
+        "verbal and written",
+        "مهارات التواصل",
+        "محاضر الاجتماعات",
+        "ورش العمل",
+        "written & verbal",
+        "written and verbal",
+        "storytelling",
+        "presentation skills",
+        "presentations",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "attention_detail",
+      "name_en": "Attention to Detail",
+      "name_ar": "الدقة والانتباه للتفاصيل",
+      "category": "core_skills",
+      "aliases": [
+        "attention to detail",
+        "detail-oriented",
+        "high accuracy",
+        "accuracy and consistency",
+        "الدقة",
+        "الانتباه للتفاصيل",
+        "دقيق ومنظم",
+        "detail orientation",
+        "data accuracy",
+        "quality assurance",
+        "quality control"
+      ]
+    },
+    {
+      "id": "cloud_platforms",
+      "name_en": "Cloud Platforms (Azure / AWS / GCP)",
+      "name_ar": "المنصات السحابية (Azure / AWS / GCP)",
+      "category": "tools",
+      "aliases": [
+        "azure",
+        "microsoft azure",
+        "aws",
+        "amazon web services",
+        "gcp",
+        "google cloud",
+        "google cloud platform",
+        "cloud platforms",
+        "الحوسبة السحابية"
+      ]
+    },
+    {
+      "id": "modern_data_stack",
+      "name_en": "Modern Data Stack (BigQuery / dbt / ClickHouse)",
+      "name_ar": "منظومة البيانات الحديثة (BigQuery / dbt)",
+      "category": "tools",
+      "aliases": [
+        "bigquery",
+        "redshift",
+        "clickhouse",
+        "snowflake",
+        "databricks",
+        "dbt",
+        "lookml",
+        "ssis",
+        "ssrs",
+        "informatica",
+        "airflow",
+        "kafka",
+        "spark",
+        "data historian"
+      ]
+    },
+    {
+      "id": "r_stats",
+      "name_en": "R / SAS Statistical Tools",
+      "name_ar": "أدوات الإحصاء (R / SAS)",
+      "category": "tools",
+      "aliases": [
+        "r language",
+        "r programming",
+        "rstudio",
+        "r studio",
+        "python/r",
+        "r/python",
+        "sas",
+        "spss",
+        "stata"
+      ]
+    },
+    {
+      "id": "crm_salesforce",
+      "name_en": "CRM & Salesforce",
+      "name_ar": "أنظمة CRM وSalesforce",
+      "category": "tools",
+      "aliases": [
+        "salesforce",
+        "salesforce admin",
+        "sales cloud",
+        "revenue cloud",
+        "hubspot",
+        "crm",
+        "dynamics 365"
+      ]
+    },
+    {
+      "id": "servicenow_itsm",
+      "name_en": "ServiceNow & ITSM",
+      "name_ar": "ServiceNow وإدارة خدمات التقنية",
+      "category": "tools",
+      "aliases": [
+        "servicenow",
+        "itsm",
+        "bmc remedy",
+        "remedy",
+        "itil",
+        "service desk",
+        "onetrust",
+        "archer",
+        "processunity"
+      ]
+    },
+    {
+      "id": "sharepoint_aconex",
+      "name_en": "Engineering & Asset Systems (Aconex / CAFM / CMMS)",
+      "name_ar": "أنظمة المشاريع والأصول (Aconex / CMMS)",
+      "category": "tools",
+      "aliases": [
+        "aconex",
+        "projectwise",
+        "cafm",
+        "cmms",
+        "oracle unifier",
+        "unifier",
+        "sharepoint",
+        "autodesk",
+        "bim",
+        "revit",
+        "autocad",
+        "mes",
+        "plm",
+        "3dexperience",
+        "wms",
+        "opera pms"
+      ]
+    },
+    {
+      "id": "ksa_gov_portals",
+      "name_en": "Saudi Gov & Domain Portals (Qiwa / Fasah / Waseel)",
+      "name_ar": "المنصات السعودية (قوى / فسح / وسيل / إفصاح)",
+      "category": "tools",
+      "aliases": [
+        "qiwa",
+        "muqeem",
+        "absher",
+        "mudad",
+        "gosi",
+        "fasah",
+        "waseel",
+        "ifsah",
+        "jadarat",
+        "قوى",
+        "مقيم",
+        "أبشر",
+        "مدد",
+        "فسح",
+        "وسيل"
+      ]
+    },
+    {
+      "id": "demand_forecasting",
+      "name_en": "S&OP, Demand & Revenue Planning",
+      "name_ar": "تخطيط الطلب وS&OP وإدارة الإيرادات",
+      "category": "methods",
+      "aliases": [
+        "s&op",
+        "s&oe",
+        "sales & operations planning",
+        "demand forecasting",
+        "demand planning",
+        "inventory management",
+        "replenishment",
+        "capacity planning",
+        "production planning",
+        "revenue management",
+        "dynamic pricing",
+        "revpar",
+        "pricing strategy",
+        "supply planning",
+        "materials planning",
+        "safety stock"
+      ]
+    },
+    {
+      "id": "reg_compliance",
+      "name_en": "Saudi & Global Regulatory Compliance",
+      "name_ar": "الامتثال التنظيمي (SAMA / ZATCA / GACA / ISO)",
+      "category": "methods",
+      "aliases": [
+        "sama",
+        "zatca",
+        "gaca",
+        "icao",
+        "iata",
+        "mawani",
+        "safiu",
+        "nca",
+        "fidic",
+        "hipaa",
+        "jcia",
+        "aml/cft",
+        "iso 27001",
+        "soc 2",
+        "pci-dss",
+        "nist csf",
+        "basel",
+        "open banking",
+        "regulatory compliance",
+        "الامتثال التنظيمي",
+        "ساما",
+        "زاتكا"
+      ]
+    },
+    {
+      "id": "pgmp_pfmp",
+      "name_en": "PgMP / PfMP / PMI-SP / PMO-CP",
+      "name_ar": "شهادات PgMP / PfMP / PMI-SP / PMO-CP",
+      "category": "certifications",
+      "aliases": [
+        "pgmp",
+        "pfmp",
+        "pmo-cp",
+        "psp",
+        "scheduling professional"
+      ]
+    },
+    {
+      "id": "cfa_cpa_socpa",
+      "name_en": "CFA / CPA / CMA / ACCA / SOCPA",
+      "name_ar": "شهادات مالية (CFA / CPA / CMA / SOCPA)",
+      "category": "certifications",
+      "aliases": [
+        "cfa",
+        "cpa",
+        "cma",
+        "acca",
+        "socpa",
+        "سوكبا"
+      ]
+    },
+    {
+      "id": "cdmp_data_cert",
+      "name_en": "CDMP / Data Governance & Analytics Certs",
+      "name_ar": "شهادات البيانات (CDMP / CAP / Google)",
+      "category": "certifications",
+      "aliases": [
+        "cdmp",
+        "cdpm",
+        "data steward certification",
+        "google data analytics",
+        "google business intelligence"
+      ]
+    },
+    {
+      "id": "itil_cobit_cbap",
+      "name_en": "ITIL / COBIT / CBAP / PMI-PBA",
+      "name_ar": "شهادات ITIL / COBIT / CBAP",
+      "category": "certifications",
+      "aliases": [
+        "itil 4",
+        "cobit",
+        "cbap",
+        "pmi-pba"
+      ]
+    },
+    {
+      "id": "grc_sec_certs",
+      "name_en": "GRC, Privacy & Security (CISSP / CISM / CAMS)",
+      "name_ar": "شهادات الأمن والخصوصية والالتزام (CISM / CAMS)",
+      "category": "certifications",
+      "aliases": [
+        "cissp",
+        "cism",
+        "cisa",
+        "crisc",
+        "cipp/e",
+        "cipm",
+        "cdpse",
+        "cams",
+        "ctprp",
+        "ccnp security"
+      ]
+    },
+    {
+      "id": "domain_certs",
+      "name_en": "Domain Certs (CIPS / CIPD / CPHQ / FIDIC / CMRP)",
+      "name_ar": "شهادات تخصصية (CIPS / CIPD / CPHQ / FIDIC)",
+      "category": "certifications",
+      "aliases": [
+        "cips",
+        "cpsm",
+        "cipd",
+        "shrm",
+        "cphq",
+        "taqeem",
+        "rics",
+        "cmrp",
+        "fidic contract management",
+        "crisis and erp certification"
+      ]
+    },
+    {
+      "id": "javascript_ts",
+      "name_en": "JavaScript / TypeScript",
+      "name_ar": "جافاسكريبت وTypeScript",
+      "category": "tools",
+      "aliases": [
+        "javascript",
+        "typescript",
+        "ecmascript",
+        "es6",
+        "جافاسكريبت",
+        "جافا سكريبت"
+      ]
+    },
+    {
+      "id": "react_frontend",
+      "name_en": "React / Angular / Vue",
+      "name_ar": "تطوير الواجهات (React / Angular / Vue)",
+      "category": "tools",
+      "aliases": [
+        "react",
+        "reactjs",
+        "react.js",
+        "next.js",
+        "nextjs",
+        "angular",
+        "vue.js",
+        "vuejs",
+        "html5",
+        "css3",
+        "tailwind css",
+        "frontend development"
+      ]
+    },
+    {
+      "id": "java_spring",
+      "name_en": "Java / Spring / Kotlin",
+      "name_ar": "جافا وSpring وKotlin",
+      "category": "tools",
+      "aliases": [
+        "java",
+        "spring boot",
+        "spring framework",
+        "kotlin",
+        "hibernate",
+        "جافا"
+      ]
+    },
+    {
+      "id": "dotnet_csharp",
+      "name_en": "C# / .NET",
+      "name_ar": "سي شارب و.NET",
+      "category": "tools",
+      "aliases": [
+        "c#",
+        ".net",
+        ".net core",
+        "asp.net",
+        "csharp",
+        "entity framework"
+      ]
+    },
+    {
+      "id": "nodejs_apis",
+      "name_en": "Node.js / REST & GraphQL APIs",
+      "name_ar": "Node.js وواجهات البرمجة APIs",
+      "category": "tools",
+      "aliases": [
+        "node.js",
+        "nodejs",
+        "express.js",
+        "rest api",
+        "restful api",
+        "restful apis",
+        "graphql",
+        "microservices",
+        "openapi",
+        "swagger"
+      ]
+    },
+    {
+      "id": "docker_k8s",
+      "name_en": "Docker & Kubernetes",
+      "name_ar": "الحاويات Docker وKubernetes",
+      "category": "tools",
+      "aliases": [
+        "docker",
+        "kubernetes",
+        "k8s",
+        "openshift",
+        "helm",
+        "containerization",
+        "terraform"
+      ]
+    },
+    {
+      "id": "git_cicd",
+      "name_en": "Git / CI-CD / DevOps",
+      "name_ar": "Git وخطوط التكامل المستمر CI/CD",
+      "category": "tools",
+      "aliases": [
+        "git",
+        "github",
+        "gitlab",
+        "bitbucket",
+        "ci/cd",
+        "jenkins",
+        "github actions",
+        "azure devops",
+        "devops"
+      ]
+    },
+    {
+      "id": "linux_infra",
+      "name_en": "Linux / Networks / Infrastructure",
+      "name_ar": "لينكس والشبكات والبنية التحتية",
+      "category": "tools",
+      "aliases": [
+        "linux",
+        "ubuntu",
+        "red hat",
+        "vmware",
+        "active directory",
+        "tcp/ip",
+        "dns",
+        "bgp",
+        "cisco",
+        "البنية التحتية",
+        "الشبكات"
+      ]
+    },
+    {
+      "id": "qa_testing",
+      "name_en": "QA & Test Automation",
+      "name_ar": "ضمان الجودة واختبار البرمجيات",
+      "category": "tools",
+      "aliases": [
+        "selenium",
+        "playwright",
+        "cypress",
+        "postman",
+        "jmeter",
+        "test automation",
+        "qa testing",
+        "automated testing",
+        "software testing",
+        "اختبار البرمجيات"
+      ]
+    },
+    {
+      "id": "ui_ux_figma",
+      "name_en": "UI/UX & Figma",
+      "name_ar": "تصميم تجربة المستخدم UI/UX وFigma",
+      "category": "tools",
+      "aliases": [
+        "figma",
+        "ui/ux",
+        "ux/ui",
+        "ux design",
+        "ui design",
+        "wireframing",
+        "prototyping",
+        "design systems",
+        "adobe xd",
+        "تجربة المستخدم",
+        "واجهات المستخدم"
+      ]
+    },
+    {
+      "id": "cyber_soc_siem",
+      "name_en": "Cybersecurity / SIEM / SOC",
+      "name_ar": "الأمن السيبراني وSIEM وSOC",
+      "category": "tools",
+      "aliases": [
+        "siem",
+        "splunk",
+        "qradar",
+        "sentinel",
+        "soc operations",
+        "security operations",
+        "penetration testing",
+        "vulnerability assessment",
+        "threat intelligence",
+        "edr",
+        "الأمن السيبراني",
+        "الامن السيبراني"
+      ]
+    },
+    {
+      "id": "network_sec",
+      "name_en": "Network & Cloud Security / IAM",
+      "name_ar": "أمن الشبكات والسحابة والهوية IAM",
+      "category": "tools",
+      "aliases": [
+        "firewall",
+        "firewalls",
+        "waf",
+        "dlp",
+        "iam",
+        "pam",
+        "zero trust",
+        "palo alto",
+        "fortinet",
+        "cloud security"
+      ]
+    },
+    {
+      "id": "autocad_civil",
+      "name_en": "AutoCAD / Civil 3D",
+      "name_ar": "أوتوكاد وCivil 3D الهندسي",
+      "category": "tools",
+      "aliases": [
+        "autocad",
+        "civil 3d",
+        "cad",
+        "etabs",
+        "staad",
+        "solidworks",
+        "اوتوكاد"
+      ]
+    },
+    {
+      "id": "bim_revit",
+      "name_en": "BIM / Revit",
+      "name_ar": "نمذجة معلومات البناء BIM وRevit",
+      "category": "tools",
+      "aliases": [
+        "revit",
+        "bim",
+        "navisworks",
+        "building information modeling",
+        "نمذجة معلومات البناء"
+      ]
+    },
+    {
+      "id": "mep_engineering",
+      "name_en": "MEP / Electrical / Mechanical Eng.",
+      "name_ar": "هندسة MEP والكهرباء والميكانيكا",
+      "category": "methods",
+      "aliases": [
+        "mep",
+        "hvac",
+        "electrical engineering",
+        "mechanical engineering",
+        "civil engineering",
+        "structural engineering",
+        "site supervision",
+        "shop drawings",
+        "هندسة كهربائية",
+        "هندسة ميكانيكية",
+        "هندسة مدنية"
+      ]
+    },
+    {
+      "id": "hse_safety",
+      "name_en": "HSE & Occupational Safety",
+      "name_ar": "الصحة والسلامة والبيئة HSE",
+      "category": "methods",
+      "aliases": [
+        "hse",
+        "ehs",
+        "occupational health",
+        "health and safety",
+        "safety inspection",
+        "permit to work",
+        "risk assessment",
+        "الصحة والسلامة",
+        "السلامة المهنية"
+      ]
+    },
+    {
+      "id": "qa_qc_inspection",
+      "name_en": "QA/QC & Technical Inspection",
+      "name_ar": "ضبط الجودة والتفتيش الهندسي QA/QC",
+      "category": "methods",
+      "aliases": [
+        "qa/qc",
+        "quality control",
+        "quality assurance",
+        "technical inspection",
+        "non-conformance",
+        "ncr",
+        "ضبط الجودة",
+        "توكيد الجودة"
+      ]
+    },
+    {
+      "id": "ifrs_accounting",
+      "name_en": "IFRS & Financial Accounting",
+      "name_ar": "المحاسبة المالية ومعايير IFRS",
+      "category": "methods",
+      "aliases": [
+        "ifrs",
+        "gaap",
+        "general ledger",
+        "accounts payable",
+        "accounts receivable",
+        "month-end close",
+        "financial statements",
+        "reconciliation",
+        "المحاسبة المالية",
+        "معايير المحاسبة",
+        "القوائم المالية"
+      ]
+    },
+    {
+      "id": "financial_modeling",
+      "name_en": "Financial Modeling & FP&A",
+      "name_ar": "النمذجة المالية والتخطيط FP&A",
+      "category": "methods",
+      "aliases": [
+        "financial modeling",
+        "fp&a",
+        "financial planning",
+        "valuation",
+        "cash flow",
+        "dcf",
+        "feasibility study",
+        "النمذجة المالية",
+        "التحليل المالي",
+        "التخطيط المالي"
+      ]
+    },
+    {
+      "id": "audit_controls",
+      "name_en": "Internal Audit & Controls",
+      "name_ar": "المراجعة الداخلية والرقابة",
+      "category": "methods",
+      "aliases": [
+        "internal audit",
+        "external audit",
+        "sox",
+        "icfr",
+        "itgc",
+        "audit remediation",
+        "التدقيق الداخلي",
+        "المراجعة الداخلية"
+      ]
+    },
+    {
+      "id": "tax_vat_zatca",
+      "name_en": "VAT / Tax & ZATCA",
+      "name_ar": "الزكاة والضريبة (ZATCA)",
+      "category": "methods",
+      "aliases": [
+        "vat",
+        "withholding tax",
+        "zakat",
+        "corporate tax",
+        "transfer pricing",
+        "e-invoicing",
+        "ضريبة القيمة المضافة",
+        "الزكاة والضريبة"
+      ]
+    },
+    {
+      "id": "digital_marketing",
+      "name_en": "Digital Marketing / SEO / Growth",
+      "name_ar": "التسويق الرقمي وSEO والنمو",
+      "category": "methods",
+      "aliases": [
+        "digital marketing",
+        "seo",
+        "sem",
+        "performance marketing",
+        "google ads",
+        "meta ads",
+        "social media marketing",
+        "content marketing",
+        "growth marketing",
+        "التسويق الرقمي",
+        "تحسين محركات البحث"
+      ]
+    },
+    {
+      "id": "b2b_sales",
+      "name_en": "B2B Sales & Account Management",
+      "name_ar": "مبيعات الشركات B2B وإدارة الحسابات",
+      "category": "methods",
+      "aliases": [
+        "b2b sales",
+        "account management",
+        "business development",
+        "lead generation",
+        "sales pipeline",
+        "enterprise sales",
+        "key account",
+        "تطوير الأعمال",
+        "إدارة الحسابات",
+        "المبيعات"
+      ]
+    },
+    {
+      "id": "product_mgmt",
+      "name_en": "Product Management & Roadmaps",
+      "name_ar": "إدارة المنتجات وخرائط الطريق",
+      "category": "methods",
+      "aliases": [
+        "product management",
+        "product roadmap",
+        "product strategy",
+        "product discovery",
+        "a/b testing",
+        "backlog prioritization",
+        "user stories",
+        "إدارة المنتجات"
+      ]
+    },
+    {
+      "id": "customer_success",
+      "name_en": "Customer Experience & Retention",
+      "name_ar": "تجربة العملاء ونجاح العميل",
+      "category": "methods",
+      "aliases": [
+        "customer success",
+        "customer experience",
+        "client retention",
+        "nps",
+        "onboarding",
+        "account retention",
+        "تجربة العميل",
+        "خدمة العملاء"
+      ]
+    },
+    {
+      "id": "talent_acquisition",
+      "name_en": "Talent Acquisition & Recruiting",
+      "name_ar": "استقطاب الكفاءات والتوظيف",
+      "category": "methods",
+      "aliases": [
+        "talent acquisition",
+        "full-cycle recruiting",
+        "sourcing",
+        "interviewing",
+        "employer branding",
+        "ats",
+        "استقطاب المواهب",
+        "التوظيف"
+      ]
+    },
+    {
+      "id": "hr_labor_law",
+      "name_en": "HR Ops / Saudi Labor Law & Nitaqat",
+      "name_ar": "عمليات الموارد البشرية ونظام العمل ونطاقات",
+      "category": "methods",
+      "aliases": [
+        "saudi labor law",
+        "labor law",
+        "nitaqat",
+        "saudization",
+        "hr operations",
+        "compensation and benefits",
+        "employee relations",
+        "نظام العمل السعودي",
+        "السعودة",
+        "نطاقات",
+        "الموارد البشرية"
+      ]
+    },
+    {
+      "id": "clinical_healthcare",
+      "name_en": "Clinical Operations & Patient Safety",
+      "name_ar": "العمليات السريرية وسلامة المرضى",
+      "category": "methods",
+      "aliases": [
+        "patient care",
+        "patient safety",
+        "clinical operations",
+        "cbahi",
+        "jci accreditation",
+        "electronic health record",
+        "hl7",
+        "fhir",
+        "سلامة المرضى",
+        "الرعاية الصحية"
+      ]
+    },
+    {
+      "id": "cloud_certs",
+      "name_en": "AWS / Azure / GCP Certs",
+      "name_ar": "شهادات السحابة (AWS / Azure / GCP)",
+      "category": "certifications",
+      "aliases": [
+        "aws certified",
+        "azure certified",
+        "google cloud certified",
+        "solutions architect",
+        "cka",
+        "ckad"
+      ]
+    },
+    {
+      "id": "cyber_tech_certs",
+      "name_en": "CEH / OSCP / CompTIA / CCNA",
+      "name_ar": "شهادات الشبكات والأمن التقني (CEH / CCNA)",
+      "category": "certifications",
+      "aliases": [
+        "ceh",
+        "oscp",
+        "security+",
+        "comptia",
+        "ccna",
+        "ccnp",
+        "gsec"
+      ]
+    },
+    {
+      "id": "hse_certs",
+      "name_en": "NEBOSH / OSHA / ISO 45001",
+      "name_ar": "شهادات السلامة (NEBOSH / OSHA)",
+      "category": "certifications",
+      "aliases": [
+        "nebosh",
+        "osha",
+        "iosh",
+        "iso 45001"
+      ]
+    },
+    {
+      "id": "hr_certs",
+      "name_en": "SHRM / PHR / CIPD",
+      "name_ar": "شهادات الموارد البشرية (SHRM / CIPD)",
+      "category": "certifications",
+      "aliases": [
+        "shrm-cp",
+        "shrm-scp",
+        "phr",
+        "sphr",
+        "cipd level"
+      ]
+    }
+  ]
+}
