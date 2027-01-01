@@ -1,0 +1,42 @@
+{
+  "consulting": {
+    "ar": "تتصدر العيّنة (17 إعلاناً؛ 16 في الرياض) أعلى حضور للذكاء الاصطناعي التطبيقي والتوليدي (6/17)، والعروض التنفيذية (8/17)، ونسبة ذكر الشهادات المهنية (7/17، أبرزها CFA وPMP وCISSP وCISM وCA)، مع ميل واضح للخبرات المتوسطة والعليا (13 إعلاناً في فئتي 3–5 و5+).",
+    "en": "Leads the sample (n=17; 16 in Riyadh) in Applied & Generative AI (6/17), Executive Presentations (8/17), and named-certification intensity (7/17, led by CFA, PMP, CISSP, CISM, and CA), skewed toward mid-to-senior talent (13 postings in 3–5 and 5+)."
+  },
+  "banking_fintech": {
+    "ar": "يبرز الامتثال التنظيمي (8/17) كسمة حاكمة للقطاع (SAMA، ZATCA، SAFIU، Open Banking، PCI-DSS، Basel) مع طلب قوي على SQL (5/17) وPython (4/17) وإكسل (6/17). يوفّر توازناً أفضل لحديثي التخرج (6 في فئة 0–2) وتظهر الشهادات في 5/17 إعلاناً أبرزها PMP والشهادات المالية وشهادات الالتزام.",
+    "en": "Regulatory compliance dominates (8/17 across SAMA, ZATCA, SAFIU, Open Banking, PCI-DSS, and Basel), paired with strong SQL (5/17), Python (4/17), and Excel (6/17). Offers solid early-career intake (6 in 0–2 yrs), with named certs in 5/17 postings (PMP, finance, and GRC/AML credentials)."
+  },
+  "tech_telecom": {
+    "ar": "يجمع القطاع (17 إعلاناً؛ 11 في الرياض) بين أدوات التسليم الرشيق وإدارة المتطلبات (BRD في 5/17 وKPIs في 8/17) مع Excel وSQL (4/17 لكلٍّ منهما) والمنصات السحابية ونمذجة البيانات (3/17). تُذكر الشهادات في 6/17 إعلاناً تتقدمها PMP (3) وPMI-ACP (2) وشهادات Agile وCDMP.",
+    "en": "Bridges Agile product delivery and requirements work (BRD 5/17, KPIs 8/17) with Excel and SQL (4/17 each), cloud platforms, and data modeling (3/17). Six of 17 postings name credentials, headed by PMP (3), PMI-ACP (2), PgMP, PRINCE2, CSM, and CDMP."
+  },
+  "energy_mining": {
+    "ar": "يتمركز ثقل القطاع في المنطقة الشرقية (الدمام 6 والخبر 2 بالإضافة إلى مواقع صناعية أخرى)، ويهيمن عليه SAP/ERP (9/17) متفوقاً بفارق واضح على بقية القطاعات، إلى جانب Power BI (4/17) وPrimavera P6 وإدارة التكاليف (7/17). الشهادات في 4/17 إعلاناً مثل PMP وPMI-SP وCIPS/CPSM وCMA.",
+    "en": "Anchored in the Eastern Province (Dammam 6, Khobar 2, plus industrial/site listings) and heavily reliant on ERP/SAP/Oracle (9/17 — highest of all sectors), alongside Power BI (4/17), Primavera P6, and cost control (7/17). Named certs appear in 4/17 postings (PMP, PMI-SP, CIPS/CPSM, CMA)."
+  },
+  "giga_realestate": {
+    "ar": "تتركز متطلبات المشاريع الكبرى (17 إعلاناً؛ 10 في الرياض) على أنظمة المشاريع والأصول مثل Aconex وCAFM وCMMS (6/17) مع Excel (9/17) وPower BI (5/17) وPrimavera P6 (4/17)، ما يعكس التحوّل نحو الجاهزية التشغيلية والتسليم. تُذكر الشهادات في 4/17 إعلاناً أبرزها PMP وPSP وTAQEEM/RICS وCBAP.",
+    "en": "Standardizes on capital-delivery and asset-handover platforms — Aconex, CAFM, CMMS (6/17) — paired with Excel (9/17), Power BI (5/17), and Primavera P6 (4/17). Four of 17 postings cite credentials including PMP, PSP, TAQEEM/RICS APC, and CBAP."
+  },
+  "logistics_aviation": {
+    "ar": "يتوزع القطاع بين الرياض (10) وجدة (6) والعلا (1)، وينقسم تقنياً بين Power BI/PostgreSQL في الطيران ومنظومات BigQuery/Looker/Tableau في التجارة السريعة، إلى جانب أنظمة تشغيل مثل AMOS وWMS وفسح. حضور الشهادات منخفض (2/17) لصالح الخبرة الميدانية والأنظمة التنظيمية (GACA/MAWANI).",
+    "en": "Splits primarily between Riyadh (10) and Jeddah (6), plus AlUla (1), with Power BI/PostgreSQL in aviation and BigQuery/Looker/Tableau in quick-commerce alongside AMOS, WMS, and Fasah. Formal certs appear rarely (2/17), as employers prioritize live-network execution and GACA/MAWANI fluency."
+  },
+  "healthcare": {
+    "ar": "يحافظ على توازن كامل عبر المسارات (6/6/6) ويُعد ثاني أعلى قطاع في تنوّع الشهادات (6/18) شاملة PMP (3) وPgMP وPRINCE2 وPMI-ACP وCPHQ وPL-300 وCDMP، إلى جانب حوكمة البيانات (6/18) والامتثال التنظيمي (5/18) ومنظومات صحية متخصصة مثل وسيل والسجلات الإلكترونية.",
+    "en": "Balanced 6/6/6 across tracks and one of the most credentialed cohorts (6/18 postings naming certs across PMP, PgMP, PRINCE2, PMI-ACP, CPHQ, PL-300, and CDMP), paired with Data Governance (6/18), regulatory compliance (5/18), and payer/clinical systems."
+  },
+  "retail_fmcg": {
+    "ar": "يركّز على سرعة التنفيذ التجاري وتخطيط الطلب وS&OP (6/16) وتحسين الإجراءات (7/16) والميزانيات والهوامش (6/16)، مع اعتماد واضح على Excel (8/16) وPower BI وSQL (3/16 لكلٍّ منهما) وSAP IBP وWMS. لم ترد أي شهادة مهنية مسمّاة في نصوص عيّنة هذا القطاع (0/16).",
+    "en": "Prioritizes commercial speed, S&OP/demand planning (6/16), process improvement (7/16), and margin/budget control (6/16), anchored by Excel (8/16), Power BI (3/16), SQL (3/16), SAP IBP, and WMS. Notably, 0 of 16 retrieved postings cite a named formal certification."
+  },
+  "tourism_entertainment": {
+    "ar": "تتصدر الميزانيات وإدارة الإيرادات (9/18) وتقارير KPIs (7/18) وتخطيط الطلب والتسعير (5/18) احتياجات القطاع (12 في الرياض و2 في مكة والبحر الأحمر 1)، إلى جانب أنظمة الضيافة مثل Opera PMS/RMS والمنصات السعودية (قوى/مقيم). تظهر الشهادات في 4/18 إعلاناً تتصدرها PMP (3).",
+    "en": "Driven by budgeting and revenue/DCF control (9/18), KPI reporting (7/18), and demand/pricing planning (5/18) across Riyadh (12), Makkah (2), Red Sea (1), and regional hubs, alongside Opera PMS/RMS and Saudi gov portals. Four of 18 cite credentials, led by PMP (3)."
+  },
+  "gov_manufacturing": {
+    "ar": "يجمع بين حوكمة البيانات الوطنية (NDMO وCDMP) ومكاتب EPMO وإدارة استمرارية الأعمال في الجهات الحكومية (عبر جدارات وSuccessFactors)، وبين التميز التشغيلي الصناعي (9/18) مثل Lean/6S وCMMS/MES/PLM وPrimavera P6 في المصانع الحديثة (KAEC 2 والدمام والرياض). الشهادات في 3/18 (CDMP وPL-300 وCMRP وLean Six Sigma).",
+    "en": "Pairs public-sector NDMO data governance, EPMO audits, and BCM (frequently on Jadarat & SuccessFactors) with shop-floor manufacturing excellence (9/18: Lean/6S, CMMS/MES/PLM, Primavera P6) across Riyadh, KAEC (2), and Dammam. Named certs appear in 3/18 postings (CDMP, PL-300, CMRP, Lean Six Sigma)."
+  }
+}
